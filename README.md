@@ -1,279 +1,87 @@
-# PROJECT: Transform My GitHub Profile into a Premium Cybersecurity Portfolio
+<p align="center">
+  <img src="assets/github-banner.png" alt="Mohammad Shaheen — Cybersecurity, Python and Java" width="100%">
+</p>
 
-Act as a senior UI/UX designer, GitHub profile specialist, frontend developer, and cybersecurity portfolio designer.
+<h1 align="center"> &gt; Mohammad Shaheen</h1>
+<h3 align="center">Cybersecurity Student | Python &amp; Java Developer | Computer Science</h3>
 
-I want you to completely redesign my real GitHub profile to achieve the same visual identity and aesthetic as the cybersecurity-themed reference image I have provided.
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-00FF9C?style=for-the-badge&labelColor=0B1110">
+  <img src="https://img.shields.io/badge/PYTHON-LEARNING%20%26%20BUILDING-00D9FF?style=for-the-badge&labelColor=0B1110">
+  <img src="https://img.shields.io/badge/JAVA-DEVELOPMENT-00FF9C?style=for-the-badge&labelColor=0B1110">
+</p>
 
-Do not just give me suggestions or code snippets. Inspect my existing repository, create the necessary files, implement the design, and prepare everything for deployment.
+---
 
-## 1. My GitHub Information
+## `whoami`
 
-GitHub username: MohammadShaheen3
+Hello! I'm **Mohammad Shaheen**, a Computer Science undergraduate at **Albukhary International University (AIU), Malaysia**.
 
-GitHub profile:
-https://github.com/MohammadShaheen3
+I'm interested in cybersecurity, programming, and understanding how digital systems work. My learning direction covers both **offensive security** and **defensive security**, with a focus on building strong foundations and learning through practical projects.
 
-Profile README repository:
-https://github.com/MohammadShaheen3/MohammadShaheen3
+## `security_interests`
 
-Education:
-Computer Science undergraduate at Albukhary International University (AIU), Malaysia.
+| 🔴 Offensive Security | 🔵 Defensive Security |
+|---|---|
+| Ethical hacking fundamentals | Network security |
+| Understanding attack techniques | Information security |
+| Vulnerability identification | Threat awareness |
+| Penetration-testing fundamentals | Secure software development |
 
-Primary specialization:
-Cybersecurity.
+*These are areas of interest and learning, not claims of professional experience.*
 
-Technical skills confirmed:
-- Python
-- Java
-- Computer Networking Fundamentals
-- Git and GitHub
-- Visual Studio Code
+## `technical_skills`
 
-Career direction:
-Both Offensive Security and Defensive Security.
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,git,github,vscode" alt="Python, Java, Git, GitHub and VS Code">
+</p>
 
-Professional interests:
-- Ethical Hacking
-- Network Security
-- Information Security
-- Vulnerability Assessment
-- Secure Software Development
-- Threat Detection
-- Python Automation
+- **Programming:** Python, Java
+- **Networking:** Computer networking fundamentals
+- **Tools:** Git, GitHub, Visual Studio Code
 
-Do not claim professional certifications, employment experience, or mastery of cybersecurity tools that I have not confirmed.
+## `current_focus`
 
-## 2. Visual Design — Follow the Reference Image
+- Strengthening Python and Java programming.
+- Building a solid foundation in computer networking.
+- Exploring offensive and defensive cybersecurity.
+- Learning secure software development practices.
+- Building and documenting practical projects.
 
-Recreate the same overall design language and atmosphere.
+## `featured_projects`
 
-Theme:
-Premium dark cybersecurity / ethical hacker aesthetic.
+### 🔐 CMRT-FYP
+My university Final Year Project.
 
-Color palette:
-- Main background: #050807
-- Secondary background: #0B1110
-- Neon green: #00FF9C
-- Cyan: #00D9FF
-- Primary text: #E6EDF3
-- Secondary text: #8B949E
+[View repository](https://github.com/MohammadShaheen3/CMRT-FYP)
 
-Visual elements:
-- A mysterious hooded cybersecurity figure using a laptop.
-- Glowing green terminal code.
-- Digital world map.
-- Cybersecurity shield and lock symbol.
-- Circuit-board patterns.
-- Subtle network connections.
-- Neon green glowing borders.
-- Minimal futuristic interface elements.
+### 💻 More projects
+[Explore all my repositories](https://github.com/MohammadShaheen3?tab=repositories)
 
-The design must feel sophisticated, technical, premium, and professional.
+*Project descriptions and technology lists will be expanded as each repository is reviewed and documented.*
 
-Avoid:
-- Cartoon graphics.
-- Excessive animations.
-- Overcrowded layouts.
-- Excessive emojis.
-- Gaming-style graphics.
-- Fake cybersecurity claims.
+## `github_statistics`
 
-## 3. Create Two Matching Images
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MohammadShaheen3&show_icons=true&hide_border=true&bg_color=0B1110&title_color=00FF9C&icon_color=00D9FF&text_color=E6EDF3" alt="GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadShaheen3&layout=compact&hide_border=true&bg_color=0B1110&title_color=00FF9C&text_color=E6EDF3" alt="Most used languages">
+</p>
 
-Create two separate image assets.
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MohammadShaheen3&hide_border=true&background=0B1110&ring=00FF9C&fire=00D9FF&currStreakLabel=00FF9C&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak">
+</p>
 
-### A. GitHub Profile Banner
+## `connect`
 
-Filename: github-banner.png
+<p align="center">
+  <a href="https://github.com/MohammadShaheen3">
+    <img src="https://img.shields.io/badge/GitHub-MohammadShaheen3-00FF9C?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1110">
+  </a>
+</p>
 
-Requirements:
-- Wide landscape composition.
-- Recommended dimensions: 1600 × 400 pixels.
-- Black and dark green background.
-- Hooded hacker positioned around the center-right.
-- Neon green terminal code.
-- Digital world map.
-- Shield and lock icon.
-- Circuit patterns around the edges.
+---
 
-Include this exact text:
-
-MOHAMMAD SHAHEEN
-
-CYBERSECURITY | PYTHON | JAVA
-
-Think like an attacker. Defend like a professional.
-
-The banner must be readable and professionally composed.
-
-Important: Do not create a screenshot of a GitHub webpage. Create a standalone banner image.
-
-### B. Matching GitHub Avatar
-
-Filename: github-avatar.png
-
-Requirements:
-- Square 1024 × 1024 pixels.
-- Same hooded cybersecurity character as the banner.
-- Dark background.
-- Neon green circular lighting.
-- Professional composition.
-- Main subject centered.
-- Must remain recognizable when cropped into a small circle.
-
-Do not include tiny text.
-
-## 4. Redesign My GitHub Profile README
-
-Create a completely new README.md.
-
-The README should resemble a professional cybersecurity dashboard.
-
-Use:
-- Centered introduction.
-- Terminal-inspired section headings.
-- Neon green and cyan badges.
-- Clean HTML and Markdown.
-- Professional skill icons.
-- Well-organized project cards.
-- GitHub statistics.
-- Contribution streak.
-- Contact section.
-
-Use the following structure:
-
-1. Hero introduction
-2. Whoami
-3. About Me
-4. Technical Skills
-5. Offensive Security
-6. Defensive Security
-7. Current Focus
-8. Featured Projects
-9. GitHub Statistics
-10. Connect With Me
-
-Use this introduction:
-
-# > Mohammad Shaheen
-
-Cybersecurity Student | Python & Java Developer | Computer Science
-
-I am a Computer Science undergraduate at Albukhary International University, Malaysia, passionate about cybersecurity, programming, and building secure digital solutions.
-
-My interests cover both offensive and defensive security, with a focus on understanding vulnerabilities, strengthening network security, and protecting digital systems.
-
-## 5. Featured Projects
-
-Inspect my actual GitHub repositories before selecting projects.
-
-GitHub:
-https://github.com/MohammadShaheen3
-
-Prioritize:
-- CMRT-FYP
-- My Portfolio
-- Mobile Application Projects
-- Study Plan Planner
-- Other relevant projects you discover.
-
-Do not invent project descriptions, features, technologies, or screenshots.
-
-Every project card should include:
-- Project name.
-- Short factual description.
-- Actual technologies used.
-- Repository link.
-- Project screenshot if available.
-
-Use attractive dark cards with subtle neon green borders.
-
-## 6. GitHub Statistics
-
-Include dynamic GitHub statistics using my actual username:
-
-MohammadShaheen3
-
-Add:
-- GitHub overview statistics.
-- Most-used programming languages.
-- Contribution streak.
-
-Use:
-- github-readme-stats.vercel.app
-- github-readme-streak-stats
-- skillicons.dev
-
-Do not fabricate followers, stars, repositories, contributions, achievements, or streaks.
-
-If an external statistics service fails, use a reliable alternative or omit the unavailable widget.
-
-## 7. Repository Organization
-
-Inspect the repository before modifying anything.
-
-Create a clean structure similar to:
-
-MohammadShaheen3/
-│
-├── README.md
-│
-├── assets/
-│   ├── github-banner.png
-│   ├── github-avatar.png
-│   └── project-screenshots/
-│
-└── .github/
-    └── workflows/
-
-Only create files that are actually needed.
-
-Do not delete my existing projects or unrelated files.
-
-## 8. Technical Requirements
-
-- All Markdown must render correctly on GitHub.
-- HTML tags must be valid.
-- All images must use correct relative paths.
-- No broken image links.
-- No fake statistics.
-- All repository URLs must be verified.
-- Responsive presentation where GitHub permits.
-- Avoid unnecessary external dependencies.
-- Optimize images for fast loading.
-- Make sure the README works in GitHub's actual Markdown renderer.
-
-Do not use unsupported CSS or JavaScript to try to customize GitHub's native interface.
-
-## 9. GitHub Implementation
-
-After implementation:
-
-1. Verify the README locally.
-2. Verify image paths.
-3. Check repository links.
-4. Review the final design.
-5. Explain how to upload the avatar through GitHub profile settings.
-6. Explain how to upload the banner asset into the profile README repository.
-7. Commit the completed changes.
-
-Do not push to GitHub without my explicit permission.
-
-## 10. Final Quality Standard
-
-I want the finished result to look like a premium cybersecurity professional's GitHub portfolio.
-
-The visual direction should be extremely close to the supplied reference image:
-
-- Black and neon green.
-- Hooded hacker identity.
-- Glowing cybersecurity elements.
-- Modern terminal-inspired README.
-- Beautiful project cards.
-- Professional typography.
-- Clean spacing.
-- Matching avatar and banner.
-
-Prioritize visual quality, authenticity, readability, and professional presentation.
-
-Start by inspecting my real GitHub profile repository and its existing contents. Then implement the complete redesign.
+<p align="center">
+  <strong>Think like an attacker. Defend like a professional.</strong><br>
+  <sub>Learn · Build · Secure · Grow</sub>
+</p>

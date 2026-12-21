@@ -1,0 +1,19 @@
+name: Profile hygiene checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check profile assets and common secret patterns
+        run: python3 tools/shaheen/check_profile.py
+      - name: Test statistics renderer
+        run: python3 -m unittest discover -s tools/shaheen -p 'test_*.py'

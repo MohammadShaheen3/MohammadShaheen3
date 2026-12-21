@@ -1,88 +1,65 @@
 <p align="center">
-  <img src="github-banner.png" alt="Mohammad Shaheen — Cybersecurity, Python and Java" width="100%">
+  <img src="assets/shaheen/cyber-banner.gif" alt="Mohammad Shaheen — Computer Science and Cybersecurity" width="100%">
 </p>
 
-
-<h1 align="center"> &gt; Mohammad Shaheen</h1>
-<h3 align="center">Cybersecurity Student | Python &amp; Java Developer | Computer Science</h3>
-
+<h1 align="center">Mohammad Shaheen</h1>
+<p align="center"><strong>Computer Science Undergraduate · Cybersecurity · Python & Java</strong></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-00FF9C?style=for-the-badge&labelColor=0B1110">
-  <img src="https://img.shields.io/badge/PYTHON-LEARNING%20%26%20BUILDING-00D9FF?style=for-the-badge&labelColor=0B1110">
-  <img src="https://img.shields.io/badge/JAVA-DEVELOPMENT-00FF9C?style=for-the-badge&labelColor=0B1110">
+  <a href="https://github.com/MohammadShaheen3?tab=repositories"><img alt="Explore projects" src="https://img.shields.io/badge/PROJECTS-Explore-00b87a?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/MohammadShaheen3/MohammadShaheen3/actions/workflows/shaheen-profile-check.yml"><img alt="Profile checks workflow status" src="https://github.com/MohammadShaheen3/MohammadShaheen3/actions/workflows/shaheen-profile-check.yml/badge.svg"></a>
+  <a href="https://github.com/MohammadShaheen3/MohammadShaheen3/actions/workflows/shaheen-stats.yml"><img alt="Statistics refresh workflow status" src="https://github.com/MohammadShaheen3/MohammadShaheen3/actions/workflows/shaheen-stats.yml/badge.svg"></a>
 </p>
 
----
+## About me
 
-## `whoami`
+I'm a Computer Science undergraduate at Albukhary International University (AIU), Malaysia, developing my skills in cybersecurity, programming and network fundamentals. I enjoy building practical software, understanding how systems work, and learning to make them more secure.
 
-Hello! I'm **Mohammad Shaheen**, a Computer Science undergraduate at **Albukhary International University (AIU), Malaysia**.
+- **Development:** Python, Java, Kotlin and web development
+- **Security interests:** network security, ethical hacking fundamentals, vulnerability awareness and secure coding
+- **Currently learning:** defensive security, authorized security testing, automation and software engineering
 
-I'm interested in cybersecurity, programming, and understanding how digital systems work. My learning direction covers both **offensive security** and **defensive security**, with a focus on building strong foundations and learning through practical projects.
+## Selected projects
 
-## `security_interests`
+| Project | Focus |
+| :--- | :--- |
+| [SHAHEEN-QUANT-AI](https://github.com/MohammadShaheen3/SHAHEEN-QUANT-AI) | Python cryptocurrency market analysis and trading bot project; experimental, not financial performance claims. |
+| [todo-list-app](https://github.com/MohammadShaheen3/todo-list-app) | Web application for task organization, progress tracking and visual statistics. |
+| [MobileAppProject](https://github.com/MohammadShaheen3/MobileAppProject) | Kotlin mobile application project. |
+| [mobile-app-learning-portfolio](https://github.com/MohammadShaheen3/mobile-app-learning-portfolio) | Kotlin mobile development learning portfolio. |
+| [studyplan-planner](https://github.com/MohammadShaheen3/studyplan-planner) | Python study planning project. |
 
-| 🔴 Offensive Security | 🔵 Defensive Security |
-|---|---|
-| Ethical hacking fundamentals | Network security |
-| Understanding attack techniques | Information security |
-| Vulnerability identification | Threat awareness |
-| Penetration-testing fundamentals | Secure software development |
-
-*These are areas of interest and learning, not claims of professional experience.*
-
-## `technical_skills`
+## Technical toolkit
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,git,github,vscode" alt="Python, Java, Git, GitHub and VS Code">
+  <img alt="Python" src="https://img.shields.io/badge/Python-163a4b?style=flat-square&logo=python&logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-163a4b?style=flat-square&logo=openjdk&logoColor=white">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-163a4b?style=flat-square&logo=kotlin&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-163a4b?style=flat-square&logo=javascript&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-163a4b?style=flat-square&logo=git&logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-163a4b?style=flat-square&logo=githubactions&logoColor=white">
 </p>
 
-- **Programming:** Python, Java
-- **Networking:** Computer networking fundamentals
-- **Tools:** Git, GitHub, Visual Studio Code
+## Cybersecurity focus
 
-## `current_focus`
+| Offensive security (learning) | Defensive security (learning) |
+| :--- | :--- |
+| Authorized lab exercises | Network security fundamentals |
+| Vulnerability identification | Secure development practices |
+| Ethical testing methodology | Threat awareness and risk mitigation |
 
-- Strengthening Python and Java programming.
-- Building a solid foundation in computer networking.
-- Exploring offensive and defensive cybersecurity.
-- Learning secure software development practices.
-- Building and documenting practical projects.
+Security testing belongs in systems I own or have explicit permission to test.
 
-## `featured_projects`
+## GitHub activity
 
-### 🔐 CMRT-FYP
-My university Final Year Project.
+<a href="https://github.com/MohammadShaheen3">
+  <img src="assets/shaheen/activity.svg" alt="GitHub contribution calendar and public repository statistics" width="100%">
+</a>
 
-[View repository](https://github.com/MohammadShaheen3/CMRT-FYP)
+<sub>Automatically refreshed from GitHub APIs. Calendar data reflects the access granted to the workflow; private activity may be omitted. No synthetic contributions are generated.</sub>
 
-### 💻 More projects
-[Explore all my repositories](https://github.com/MohammadShaheen3?tab=repositories)
+## Connect
 
-*Project descriptions and technology lists will be expanded as each repository is reviewed and documented.*
+- [GitHub repositories](https://github.com/MohammadShaheen3?tab=repositories)
+- [Security reporting](https://github.com/MohammadShaheen3/MohammadShaheen3/security/policy)
 
-## `github_statistics`
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MohammadShaheen3&show_icons=true&hide_border=true&bg_color=0B1110&title_color=00FF9C&icon_color=00D9FF&text_color=E6EDF3" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadShaheen3&layout=compact&hide_border=true&bg_color=0B1110&title_color=00FF9C&text_color=E6EDF3" alt="Most used languages">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MohammadShaheen3&hide_border=true&background=0B1110&ring=00FF9C&fire=00D9FF&currStreakLabel=00FF9C&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak">
-</p>
-
-## `connect`
-
-<p align="center">
-  <a href="https://github.com/MohammadShaheen3">
-    <img src="https://img.shields.io/badge/GitHub-MohammadShaheen3-00FF9C?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1110">
-  </a>
-</p>
-
----
-
-<p align="center">
-  <strong>Think like an attacker. Defend like a professional.</strong><br>
-  <sub>Learn · Build · Secure · Grow</sub>
-</p>
+<p align="center"><img src="assets/shaheen/signal.gif" alt="Learn, build, secure" width="100%"></p>

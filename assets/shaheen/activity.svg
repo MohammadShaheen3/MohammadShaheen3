@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-label="GitHub activity">
+<rect width="1000" height="320" rx="16" fill="#091612"/>
+<rect x="1" y="1" width="998" height="318" rx="16" fill="none" stroke="#225342"/>
+<text x="28" y="39" font-family="monospace" font-size="23" fill="#81f7b0" font-weight="bold">GITHUB / ACTIVITY</text>
+<text x="28" y="65" font-family="monospace" font-size="14" fill="#aac3bc" font-weight="normal">Awaiting first successful refresh</text>
+<rect x="28" y="81" width="296" height="70" rx="8" fill="#12271f"/>
+<text x="40" y="103" font-family="monospace" font-size="12" fill="#aac3bc" font-weight="normal">PUBLIC REPOSITORIES</text>
+<text x="40" y="135" font-family="monospace" font-size="27" fill="#d3fce3" font-weight="bold">—</text>
+<rect x="344" y="81" width="296" height="70" rx="8" fill="#12271f"/>
+<text x="356" y="103" font-family="monospace" font-size="12" fill="#aac3bc" font-weight="normal">FOLLOWERS</text>
+<text x="356" y="135" font-family="monospace" font-size="27" fill="#d3fce3" font-weight="bold">—</text>
+<rect x="660" y="81" width="296" height="70" rx="8" fill="#12271f"/>
+<text x="672" y="103" font-family="monospace" font-size="12" fill="#aac3bc" font-weight="normal">CONTRIBUTIONS / API YEAR</text>
+<text x="672" y="135" font-family="monospace" font-size="27" fill="#d3fce3" font-weight="bold">—</text>
+<text x="28" y="194" font-family="monospace" font-size="16" fill="#aac3bc" font-weight="normal">Contribution calendar unavailable until an authorized API refresh succeeds.</text>
+<text x="28" y="222" font-family="monospace" font-size="14" fill="#aac3bc" font-weight="normal">No estimated or fabricated contribution counts are displayed.</text>
+<text x="28" y="306" font-family="monospace" font-size="12" fill="#aac3bc" font-weight="normal">Not yet refreshed  |  GitHub API data</text>
+</svg>

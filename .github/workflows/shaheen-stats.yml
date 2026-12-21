@@ -1,0 +1,33 @@
+name: Refresh GitHub statistics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * 1,4'
+  push:
+    paths:
+      - '.github/workflows/shaheen-stats.yml'
+      - 'tools/shaheen/update_stats.py'
+permissions:
+  contents: write
+concurrency:
+  group: shaheen-profile-statistics
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'MohammadShaheen3/MohammadShaheen3' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Fetch genuine GitHub data
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
+        run: python3 tools/shaheen/update_stats.py
+      - name: Publish refreshed graphic as automation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/shaheen/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore(profile): refresh API statistics"
+          git push

@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="assets/github-banner.png" alt="Mohammad Shaheen — Cybersecurity, Python and Java" width="100%">
+  <img src="github-banner.png" alt="Mohammad Shaheen — Cybersecurity, Python and Java" width="100%">
 </p>
+
 
 <h1 align="center"> &gt; Mohammad Shaheen</h1>
 <h3 align="center">Cybersecurity Student | Python &amp; Java Developer | Computer Science</h3>
